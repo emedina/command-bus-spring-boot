@@ -1,7 +1,7 @@
 # 🚌 Spring Command Bus
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Java Version](https://img.shields.io/badge/Java-25-blue)
+![Java Version](https://img.shields.io/badge/Java-27-blue)
 ![Test Coverage](https://img.shields.io/badge/coverage-90%25-brightgreen)
 
 A lightweight command bus implementation for Spring Boot applications that enables centralized command handling using Spring's dependency injection capabilities.
@@ -54,7 +54,7 @@ Add the dependency to your `pom.xml`:
 <dependency>
     <groupId>io.github.emedina</groupId>
     <artifactId>command-bus-spring-boot</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 
@@ -180,11 +180,11 @@ mvn test
 
 ## 📋 Dependencies
 
-| Dependency | Version | Purpose |
-|------------|---------|---------|
-| **Spring Framework** | 7.0.2 | Core Spring integration |
-| **Java** | 25 | Runtime platform |
-| **Shared Kernel Command Bus** | 1.0.0 | Command interfaces |
+| Dependency                          | Version | Purpose                 |
+|-------------------------------------|---------|-------------------------|
+| **Spring Framework**                | 7.1.1   | Core Spring integration |
+| **Java**                            | 27      | Runtime platform        |
+| **Architecture Kernel Command Bus** | 1.1.0   | Command interfaces      |
 
 ## 🤝 Contributing
 
