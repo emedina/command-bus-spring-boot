@@ -1,13 +1,12 @@
 package com.emedina.command.spring;
 
-import java.util.HashMap;
-import java.util.Map;
-
+import com.emedina.architecturekernel.command.Command;
+import com.emedina.architecturekernel.command.core.CommandHandler;
 import org.springframework.context.ApplicationContext;
 import org.springframework.core.GenericTypeResolver;
 
-import com.emedina.sharedkernel.command.Command;
-import com.emedina.sharedkernel.command.core.CommandHandler;
+import java.util.HashMap;
+import java.util.Map;
 
 /**
  * A registry that holds the mapping between a command and its handler using Spring's {@link ApplicationContext}.

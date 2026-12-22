@@ -1,7 +1,10 @@
 package com.emedina.command.spring;
 
-import static org.assertj.core.api.Assertions.assertThat;
-
+import com.emedina.architecturekernel.command.core.CommandBus;
+import com.emedina.command.spring.fixtures.AnotherTestCommand;
+import com.emedina.command.spring.fixtures.AnotherTestCommandHandler;
+import com.emedina.command.spring.fixtures.TestCommand;
+import com.emedina.command.spring.fixtures.TestCommandHandler;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -11,11 +14,7 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.test.context.ContextConfiguration;
 import org.springframework.test.context.junit.jupiter.SpringJUnitConfig;
 
-import com.emedina.command.spring.fixtures.AnotherTestCommand;
-import com.emedina.command.spring.fixtures.AnotherTestCommandHandler;
-import com.emedina.command.spring.fixtures.TestCommand;
-import com.emedina.command.spring.fixtures.TestCommandHandler;
-import com.emedina.sharedkernel.command.core.CommandBus;
+import static org.assertj.core.api.Assertions.assertThat;
 
 /**
  * Integration tests for SpringCommandBus with real Spring context.

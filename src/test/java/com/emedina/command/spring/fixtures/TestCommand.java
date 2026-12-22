@@ -1,6 +1,6 @@
 package com.emedina.command.spring.fixtures;
 
-import com.emedina.sharedkernel.command.Command;
+import com.emedina.architecturekernel.command.Command;
 
 /**
  * Test command fixture for testing the command bus.

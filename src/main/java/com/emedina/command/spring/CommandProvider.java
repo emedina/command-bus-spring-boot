@@ -1,8 +1,7 @@
 package com.emedina.command.spring;
 
+import com.emedina.architecturekernel.command.core.CommandHandler;
 import org.springframework.context.ApplicationContext;
-
-import com.emedina.sharedkernel.command.core.CommandHandler;
 
 /**
  * Creates a command handler that makes use of Spring's dependency injection capabilities.

@@ -1,6 +1,6 @@
 package com.emedina.command.spring.fixtures;
 
-import com.emedina.sharedkernel.command.core.CommandHandler;
+import com.emedina.architecturekernel.command.core.CommandHandler;
 
 /**
  * Another test command handler fixture for testing multiple command types.

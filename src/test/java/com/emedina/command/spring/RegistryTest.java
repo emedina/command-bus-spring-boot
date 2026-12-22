@@ -1,9 +1,11 @@
 package com.emedina.command.spring;
 
-import static org.assertj.core.api.Assertions.assertThat;
-import static org.assertj.core.api.Assertions.assertThatThrownBy;
-import static org.mockito.Mockito.when;
-
+import com.emedina.architecturekernel.command.core.CommandHandler;
+import com.emedina.command.spring.fixtures.AnotherTestCommand;
+import com.emedina.command.spring.fixtures.AnotherTestCommandHandler;
+import com.emedina.command.spring.fixtures.RawTypeCommandHandler;
+import com.emedina.command.spring.fixtures.TestCommand;
+import com.emedina.command.spring.fixtures.TestCommandHandler;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -11,12 +13,9 @@ import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.context.ApplicationContext;
 
-import com.emedina.command.spring.fixtures.AnotherTestCommand;
-import com.emedina.command.spring.fixtures.AnotherTestCommandHandler;
-import com.emedina.command.spring.fixtures.RawTypeCommandHandler;
-import com.emedina.command.spring.fixtures.TestCommand;
-import com.emedina.command.spring.fixtures.TestCommandHandler;
-import com.emedina.sharedkernel.command.core.CommandHandler;
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import static org.mockito.Mockito.when;
 
 /**
  * Unit tests for Registry.

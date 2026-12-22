@@ -1,8 +1,8 @@
 package com.emedina.command.spring;
 
-import com.emedina.sharedkernel.command.Command;
-import com.emedina.sharedkernel.command.core.CommandBus;
-import com.emedina.sharedkernel.command.core.CommandHandler;
+import com.emedina.architecturekernel.command.Command;
+import com.emedina.architecturekernel.command.core.CommandBus;
+import com.emedina.architecturekernel.command.core.CommandHandler;
 import org.springframework.context.annotation.Bean;
 
 /**

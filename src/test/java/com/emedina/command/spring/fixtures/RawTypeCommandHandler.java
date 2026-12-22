@@ -1,7 +1,7 @@
 package com.emedina.command.spring.fixtures;
 
-import com.emedina.sharedkernel.command.Command;
-import com.emedina.sharedkernel.command.core.CommandHandler;
+import com.emedina.architecturekernel.command.Command;
+import com.emedina.architecturekernel.command.core.CommandHandler;
 
 /**
  * Test fixture for a command handler without proper generic type information.
